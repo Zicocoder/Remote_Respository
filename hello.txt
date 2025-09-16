@@ -1,1 +1,7 @@
-Hello, world! This is my learning text for the course! Kind regards Zackaria Azzoug 
+Hello, world! 
+
+This is my learning text for the course! 
+
+Kind regards Zackaria Azzoug 
+
+Also editing to learn even more GIT.
